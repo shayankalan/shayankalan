@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm a Computer Engineering Student! 👋
 
-<!--
-**shayankalan/shayankalan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate Computer Engineering student with a strong interest in **Backend Development** and **DevOps**. I love understanding how software works under the hood and how to deploy it efficiently.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack & Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend Languages:** Python, Java, C, C++
+- **DevOps & Infrastructure (Learning):** Linux, Docker, Jenkins
+
+### 🌱 What I'm Currently Working On
+- Deepening my knowledge in Backend system design with Python.
+- Practicing containerization with Docker and building CI/CD pipelines.
+
+### 📫 How to reach me
+-LinkedIn:
+-Email: shayan.k2004@gmail.com
