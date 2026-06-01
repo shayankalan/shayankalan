@@ -12,7 +12,7 @@ I am a passionate Computer Engineering student with a strong interest in **Backe
 - Practicing containerization with Docker and building CI/CD pipelines.
 
 ### 📫 How to reach me
--LinkedIn: www.linkedin.com/in/shayan-
-kalan
+-LinkedIn:
+www.linkedin.com/in/shayan-kalan
 
 -Email: shayan.k2004@gmail.com
